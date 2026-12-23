@@ -135,6 +135,7 @@ function getIcon(identifier) {
   if (identifier === "celo") return Icons.Celo;
   if (identifier === "ethereum") return Icons.Ethereum;
   if (identifier === "bitcoin") return Icons.Bitcoin;
+  if (identifier === "nano") return Icons.Nano;
   return Icons.Moon;
 }
 

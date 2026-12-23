@@ -835,7 +835,7 @@
         },
         "identifiers": {
           "type": "string",
-          "description": "You can set a list of denomination Default is \"bitcoin,ethereum,celo\". Only theses 3 identifiers have a personalized icon"
+          "description": "You can set a list of denomination Default is \"bitcoin,ethereum,celo\". Only theses 3 identifiers and \"nano\" have a personalized icon"
         },
         "precision": {
           "type": "number",
