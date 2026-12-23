@@ -194,6 +194,7 @@ export const Moon = React.lazy(() => import("./library/moon.jsx"));
 export const Mpv = React.lazy(() => import("./library/mpv.jsx"));
 export const Music = React.lazy(() => import("./library/music.jsx"));
 export const N8n = React.lazy(() => import("./library/n8n.jsx"));
+export const Nano = React.lazy(() => import("./library/nano.jsx"));
 export const NeteaseMusic = React.lazy(
   () => import("./library/netease-music.jsx"),
 );
